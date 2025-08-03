@@ -1,0 +1,1 @@
+{"n_actions": 14, "gamma": 0.99, "initial_exploration": 100, "exploration_rate": 0.9, "replay_size": 10, "target_update_frequency": 1000, "learning_rate": 0.01, "alpha": 0.001, "momentum": null, "eps": 0.1, "buffer_size": 100, "obs_size": 82}
